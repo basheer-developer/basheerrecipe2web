@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Gallery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="saylani.css">
+
+</head>
+<body>
+
+<div class="food-container">
+
+    <h1 class="title">Our Special Food Collection</h1>
+    <p class="subtitle">Click tabs or enjoy auto sliding</p>
+
+    <!-- Tabs -->
+    <div class="tabs">
+        <button class="tab active" onclick="showSlide(0)">Biryani</button>
+        <button class="tab" onclick="showSlide(1)">Karahi</button>
+        <button class="tab" onclick="showSlide(2)">Burger</button>
+        <button class="tab" onclick="showSlide(3)">Dessert</button>
+    </div>
+
+    <!-- Slider -->
+    <div class="slider">
+        <img src="./biryani21.png" width="" class="slide active">
+        <img src="./1234.jpg" class="slide">
+        <img src="./biryani21.png" class="slide">
+        <img src="./desert1.png" class="slide">
+    </div>
+
+</div>
+
+<script>
+    let currentIndex = 0;
+    const slides = document.querySelectorAll(".slide");
+    const tabs = document.querySelectorAll(".tab");
+
+    function showSlide(index) {
+        slides.forEach(slide => slide.classList.remove("active"));
+        tabs.forEach(tab => tab.classList.remove("active"));
+
+        slides[index].classList.add("active");
+        tabs[index].classList.add("active");
+        currentIndex = index;
+    }
+
+    // Auto slider
+    setInterval(() => {
+        currentIndex = (currentIndex + 1) % slides.length;
+        showSlide(currentIndex);
+    }, 4000);
+</script>
+
+</body>
+</html>
