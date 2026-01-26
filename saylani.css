@@ -249,19 +249,19 @@
     --sp-accent-color: #f4cc4f;
 }
 
-/* Navbar */
+
 .sp-navbar {
     background-color: #fff !important;
     border-bottom: 2px solid #f0f0f0;
     padding: 10px 0;
 }
 
-/* Brand */
+
 .sp-navbar-brand img {
     height: 45px;
 }
 
-/* Links */
+
 .sp-nav-link {
     color: #333 !important;
     font-weight: 700;
@@ -270,7 +270,7 @@
     padding: 10px 15px !important;
 }
 
-/* Dropdown */
+
 .sp-dropdown-menu {
     border: none;
     box-shadow: 0 8px 20px rgba(0,0,0,0.1);
@@ -306,20 +306,20 @@
     padding: 8px 20px;
 }
 
-/* Icons */
+
 .sp-icon-group i {
     font-size: 18px;
     margin-left: 15px;
     cursor: pointer;
 }
 
-/* Responsive */
+
 @media (max-width: 991px) 
     .sp-dropdown-menu {
         box-shadow: none;
         border-left: 2px solid var(--sp-accent-color);
     }
-    /* basheer */
+    
     * {
     margin: 0;
     padding: 0;
@@ -351,7 +351,7 @@ body {
     margin-bottom: 30px;
 }
 
-/* Tabs */
+
 .tabs {
     display: flex;
     justify-content: center;
@@ -375,7 +375,7 @@ body {
     color: white;
 }
 
-/* Slider */
+
 .slider {
     width: 100%;
     height: 420px;
@@ -399,7 +399,7 @@ body {
     transform: scale(1);
 }
 
-/* shabeer */
+
 * {
     margin: 0;
     padding: 0;
@@ -411,7 +411,7 @@ body {
     background: #f5f5f5;
 }
 
-/* Header */
+
 header {
     background: #d35400;
     color: white;
@@ -428,7 +428,7 @@ header p {
     font-size: 18px;
 }
 
-/* Recipe Section */
+
 .recipes {
     display: flex;
     gap: 20px;
@@ -437,7 +437,7 @@ header p {
     flex-wrap: wrap;
 }
 
-/* Cards */
+
 .card {
     background: white;
     width: 280px;
@@ -482,7 +482,7 @@ header p {
     background: #e67e22;
 }
 
-/* Footer */
+
 footer {
     background: #333;
     color: white;
@@ -490,7 +490,7 @@ footer {
     padding: 15px;
     margin-top: 30px;
 }
-/* fahad */
+
 *{
     margin:0;
     padding:0;
@@ -498,7 +498,7 @@ footer {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/* Hero Section */
+
 .hero{
     height:80vh;
     background:linear-gradient(120deg,#ff7a18,#ff3d00);
@@ -536,7 +536,7 @@ footer {
     color:white;
 }
 
-/* Menu Section */
+
 .menu{
     padding:70px 60px;
     background:#f8f8f8;
@@ -573,7 +573,7 @@ footer {
     color:#555;
 }
 
-/* Footer */
+
 footer{
     background:#111;
     color:white;
@@ -588,7 +588,6 @@ footer{
     font-family: 'Segoe UI', sans-serif;
 }
 
-/* Hero */
 .hero{
     height:80vh;
     background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
@@ -620,7 +619,7 @@ footer{
     opacity:0.9;
 }
 
-/* Dinner Menu */
+
 .dinner-menu{
     padding:80px 60px;
     background:#0f0f0f;
@@ -659,7 +658,7 @@ footer{
     font-size:14px;
 }
 
-/* Footer */
+
 footer{
     background:#000;
     color:#aaa;
@@ -667,7 +666,7 @@ footer{
     padding:22px;
     font-size:13px;
 }
-/* abdullah */
+
 *{
     margin:0;
     padding:0;
@@ -675,7 +674,7 @@ footer{
     font-family: 'Segoe UI', sans-serif;
 }
 
-/* Hero */
+
 .hero{
     height:80vh;
     background:linear-gradient(rgba(255,255,255,0.6),rgba(255,255,255,0.6)),
@@ -706,7 +705,7 @@ footer{
     letter-spacing:3px;
 }
 
-/* Breakfast Menu */
+
 .breakfast-menu{
     padding:80px 60px;
     background:#fafafa;
@@ -745,7 +744,7 @@ footer{
     font-size:14px;
 }
 
-/* Footer */
+
 footer{
     background:#f0f0f0;
     color:#555;
@@ -753,7 +752,7 @@ footer{
     padding:22px;
     font-size:13px;
 }
-/* kareem */
+
 *{
     margin:0;
     padding:0;
@@ -761,7 +760,7 @@ footer{
     font-family:'Segoe UI', sans-serif;
 }
 
-/* Hero */
+
 .hero{
     height:80vh;
     background:linear-gradient(rgba(255,200,100,0.6),rgba(255,200,100,0.6)),
@@ -792,7 +791,7 @@ footer{
     letter-spacing:3px;
 }
 
-/* Lunch Menu */
+
 .lunch-menu{
     padding:80px 60px;
     background:#fff7ec;
@@ -831,7 +830,6 @@ footer{
     font-size:14px;
 }
 
-/* Footer */
 footer{
     background:#f3e6d6;
     color:#5a3d1c;
@@ -840,7 +838,7 @@ footer{
     font-size:13px;
 }
 
-/* waheed */
+
 *{
     margin:0;
     padding:0;
@@ -852,7 +850,7 @@ body{
     background:#f4f4f4;
 }
 
-/* Hero */
+
 .hero{
     background:#333;
     color:white;
@@ -869,7 +867,7 @@ body{
     font-size:18px;
 }
 
-/* Tools Section */
+
 .tools{
     padding:50px;
     display:grid;
@@ -906,7 +904,7 @@ body{
     font-size:14px;
 }
 
-/* Footer */
+
 footer{
     background:#222;
     color:white;
@@ -914,7 +912,7 @@ footer{
     padding:15px;
 }
 
-/* ajmal */
+
 body {
     font-family: Arial, sans-serif;
     background-color: #f7f7f7;
@@ -963,7 +961,7 @@ body {
     font-size: 14px;
 }
 
-/* 📱 Media Query */
+
 @media (max-width: 600px) {
     .container {
         flex-direction: column;
@@ -974,7 +972,7 @@ body {
         width: 90%;
     }
 }
-   /* fareed */
+   
    body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -1021,7 +1019,7 @@ body {
     padding: 0 10px 15px;
 }
 
-/* 📱 Responsive */
+
 @media (max-width: 600px) {
     .hack-box {
         width: 90%;
@@ -1038,7 +1036,7 @@ body{
     background:#f4f4f4;
 }
 
-/* KITCHEN */
+
 .kitchen{
     padding:60px 20px;
     text-align:center;
@@ -1057,7 +1055,7 @@ body{
     line-height:1.8;
 }
 
-/* ITEMS */
+
 .kitchen-items{
     display:flex;
     gap:30px;
@@ -1094,7 +1092,7 @@ body{
     font-size:14px;
 }
 
-/* RESPONSIVE */
+
 @media(max-width:768px){
     .box{
         width:100%;
@@ -1103,4 +1101,49 @@ body{
     .kitchen h1{
         font-size:30px;
     }
+}
+ 
+
+ Navbar Base
+.navbar {
+  background: #0f172a;
+}
+
+.logo-img {
+  height: 45px;
+}
+
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: #020617;
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .navbar-nav {
+    text-align: center;
+  }
+
+  .nav-item {
+    margin: 10px 0;
+  }
+
+  .dropdown-menu {
+    text-align: center;
+  }
+
+  .d-flex.gap-3 {
+    justify-content: center;
+    margin-top: 15px;
+  }
 }
